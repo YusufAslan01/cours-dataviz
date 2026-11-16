@@ -1,6 +1,3 @@
-# Depuis ce dossier : source("analyse.R", encoding = "UTF-8")
-# Packages : install.packages(c("sf", "ggplot2", "scales", "ragg"))
-
 if (.Platform$OS.type == "windows") {
   invisible(Sys.setlocale("LC_CTYPE", "English_United States.utf8"))
 }
