@@ -1,20 +1,26 @@
-# Les prénoms au fil des générations
+  # Les prénoms au fil des générations
 
 Le tableau de bord est disponible [ici](https://yusufaslan.shinyapps.io/prenoms-generations/).
 
 ## Démarche
 
-Nous avons utilisé les données de l’INSEE pour voir comment les prénoms donnés en France ont changé entre 1900 et 2022. L’application permet de choisir une période, les filles ou les garçons et les prénoms à comparer. Deux onglets regroupent les courbes, les classements et la comparaison par décennie.
+J’ai choisi le fichier national `nat2022.csv` de l’INSEE pour étudier les prénoms donnés en France entre 1900 et 2022. Il indique le nombre d’enfants ayant reçu chaque prénom, par année et par sexe.
 
-Les pourcentages permettent de comparer les années malgré les variations du nombre de naissances. Ils sont calculés avec les naissances du fichier, filles et garçons séparés, prénoms rares inclus. Quand un chiffre manque, il reste vide au lieu de devenir zéro.
+J’ai retiré les lignes dont l’année est inconnue. Les prénoms rares regroupés par l’INSEE ne sont pas affichés dans les graphiques, mais ils restent dans le total utilisé pour calculer les pourcentages. Quand un chiffre manque, il reste vide au lieu d’être remplacé par zéro.
+
+L’application comporte deux onglets. Le premier permet de suivre jusqu’à quatre prénoms, de consulter les dix premiers d’une année et de comparer deux dates. Le second montre les prénoms en tête par décennie. Les courbes servent à suivre l’évolution, les barres à comparer les valeurs et le tableau coloré à repérer les changements entre générations.
+
+Les filtres permettent de choisir la période, les filles ou les garçons et les prénoms à comparer. L’affichage en pourcentage est proposé par défaut, car le nombre de naissances varie selon les années. On peut aussi afficher le nombre d’enfants et télécharger les données.
 
 ## Résultats
 
-- Marie passe de 7,40 % des naissances féminines du fichier en 1946 à 0,16 % en 2022 : le prénom devient beaucoup moins fréquent.
-- Julie atteint son pic en 1987, Emma en 2006 : les prénoms populaires changent d’une génération à l’autre.
-- En 2022, Jade est en tête chez les filles avec 3 420 enfants, et Gabriel chez les garçons avec 4 889.
+- Marie passe de 7,40 % des naissances féminines du fichier en 1946 à 0,16 % en 2022. Le prénom devient donc beaucoup moins fréquent, même en tenant compte des variations du nombre de naissances.
+- En nombre de naissances, Julie atteint son pic en 1987 avec 9 934 filles, et Emma en 2006 avec 7 095. Les deux prénoms connaissent leur succès à des époques différentes.
+- En 2022, Jade arrive en tête chez les filles avec 3 420 enfants, et Gabriel chez les garçons avec 4 889.
 
-Avant 1946, le fichier est incomplet. Certains petits nombres ne sont pas publiés et Mayotte est prise en compte depuis 2013.
+Les graphiques montrent ainsi des prénoms qui deviennent populaires, puis laissent leur place à d’autres. La vue par décennie permet de retrouver ces changements sur une longue période.
+
+Il reste quelques limites : le fichier est incomplet avant 1946, certains petits nombres ne sont pas publiés et Mayotte est prise en compte depuis 2013. Ces données montrent comment les choix évoluent, mais elles n’expliquent pas pourquoi les parents choisissent un prénom.
 
 ## Règles appliquées
 
