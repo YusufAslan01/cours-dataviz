@@ -33,4 +33,4 @@ Les données couvrent les émissions produites sur chaque territoire, hors chang
 
 **Sources** · [Our World in Data, Global Carbon Budget 2026](https://github.com/owid/co2-data) · [GoldenViz, Wajdi Ben Saad](https://goldenviz.org/fr/summary.html)
 
-[Script R](analyse.R) (`ggplot2`, `cowplot`) · [Données de 2025](co2-2025.csv)
+[Données de 2025](co2-2025.csv)
